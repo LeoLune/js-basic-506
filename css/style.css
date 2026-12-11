@@ -319,6 +319,7 @@ button:focus-visible {
   width: 16px;
   height: 16px;
   margin-left: 5px;
+  transition: all 0.3s;
 }
 .language-wrap .icon-pg-chevron-sm img {
   width: 100%;
